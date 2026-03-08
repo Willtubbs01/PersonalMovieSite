@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Picker</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Movie Picker</h1>
+    <p class="subtitle">Choose your favorite genres, languages, and decades</p>
+
+    <div class="filters">
+      <div class="filter-group">
+        <h2>Genres</h2>
+        <div class="checkbox-grid">
+          <label class="checkbox-item"><input type="checkbox" name="genre" value="28"> Action</label>
+          <label class="checkbox-item"><input type="checkbox" name="genre" value="12"> Adventure</label>
+          <label class="checkbox-item"><input type="checkbox" name="genre" value="16"> Animation</label>
+          <label class="checkbox-item"><input type="checkbox" name="genre" value="35"> Comedy</label>
+          <label class="checkbox-item"><input type="checkbox" name="genre" value="80"> Crime</label>
+          <label class="checkbox-item"><input type="checkbox" name="genre" value="18"> Drama</label>
+          <label class="checkbox-item"><input type="checkbox" name="genre" value="10751"> Family</label>
+          <label class="checkbox-item"><input type="checkbox" name="genre" value="14"> Fantasy</label>
+          <label class="checkbox-item"><input type="checkbox" name="genre" value="27"> Horror</label>
+          <label class="checkbox-item"><input type="checkbox" name="genre" value="9648"> Mystery</label>
+          <label class="checkbox-item"><input type="checkbox" name="genre" value="10749"> Romance</label>
+          <label class="checkbox-item"><input type="checkbox" name="genre" value="878"> Sci-Fi</label>
+          <label class="checkbox-item"><input type="checkbox" name="genre" value="53"> Thriller</label>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h2>Languages</h2>
+        <div class="checkbox-grid">
+          <label class="checkbox-item"><input type="checkbox" name="language" value="en"> English</label>
+          <label class="checkbox-item"><input type="checkbox" name="language" value="es"> Spanish</label>
+          <label class="checkbox-item"><input type="checkbox" name="language" value="fr"> French</label>
+          <label class="checkbox-item"><input type="checkbox" name="language" value="ja"> Japanese</label>
+          <label class="checkbox-item"><input type="checkbox" name="language" value="ko"> Korean</label>
+          <label class="checkbox-item"><input type="checkbox" name="language" value="de"> German</label>
+          <label class="checkbox-item"><input type="checkbox" name="language" value="it"> Italian</label>
+          <label class="checkbox-item"><input type="checkbox" name="language" value="hi"> Hindi</label>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h2>Decades</h2>
+        <div class="checkbox-grid">
+          <label class="checkbox-item"><input type="checkbox" name="decade" value="1970"> 1970s</label>
+          <label class="checkbox-item"><input type="checkbox" name="decade" value="1980"> 1980s</label>
+          <label class="checkbox-item"><input type="checkbox" name="decade" value="1990"> 1990s</label>
+          <label class="checkbox-item"><input type="checkbox" name="decade" value="2000"> 2000s</label>
+          <label class="checkbox-item"><input type="checkbox" name="decade" value="2010"> 2010s</label>
+          <label class="checkbox-item"><input type="checkbox" name="decade" value="2020"> 2020s</label>
+        </div>
+      </div>
+
+      <button id="getMovieBtn">Get Movie Recommendation</button>
+
+      <div class="selected-values" id="selectedValues">
+        Your selected filters will appear here.
+      </div>
+    </div>
+
+    <div class="result" id="movieResult">
+      <img id="moviePoster" src="" alt="Movie Poster" />
+      <div class="movie-title" id="movieTitle">Movie Title</div>
+      <div class="movie-info" id="movieInfo">Year • Rating • Runtime</div>
+      <div class="overview" id="movieOverview">Movie overview will appear here.</div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
